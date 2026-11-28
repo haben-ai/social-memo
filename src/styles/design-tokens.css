@@ -1,0 +1,53 @@
+/*
+ * KEEP design tokens — Scandinavian minimalism: warm whites, charcoal type,
+ * hairline borders, one restrained bronze accent. Status colours are muted.
+ */
+:root {
+  color-scheme: light;
+  --bg: #f7f6f3;
+  --surface: #ffffff;
+  --surface-2: #f1efea;
+  --surface-3: #e9e6df;
+  --line: #e6e3dc;
+  --line-strong: #d3cfc6;
+  --text: #22211f;
+  --text-2: #64615b;
+  --text-3: #8f8b83;
+  --accent: #7a5a32;
+  --accent-hover: #664a27;
+  --accent-soft: #f2ebe0;
+  --on-accent: #fffdf9;
+  --danger: #a63a2f;
+  --danger-soft: #f8e9e6;
+  --status-unread: #7a5a32;
+  --status-reading: #3f6589;
+  --status-read: #4f7350;
+  --focus: #7a5a32;
+  --shadow-sm: 0 1px 2px rgba(34, 33, 31, 0.05);
+  --shadow-md: 0 8px 28px rgba(34, 33, 31, 0.1), 0 1px 3px rgba(34, 33, 31, 0.06);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #161614;
+  --surface: #1e1e1c;
+  --surface-2: #252523;
+  --surface-3: #2e2d2a;
+  --line: #2f2e2b;
+  --line-strong: #403e3a;
+  --text: #ecebe6;
+  --text-2: #a9a69f;
+  --text-3: #7c7972;
+  --accent: #d6b385;
+  --accent-hover: #e3c497;
+  --accent-soft: #2f281f;
+  --on-accent: #1a1712;
+  --danger: #ef8a7d;
+  --danger-soft: #3a2320;
+  --status-unread: #d6b385;
+  --status-reading: #8db3d8;
+  --status-read: #9cc49b;
+  --focus: #d6b385;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.45), 0 1px 3px rgba(0, 0, 0, 0.3);
+}

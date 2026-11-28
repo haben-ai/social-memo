@@ -1,0 +1,85 @@
+<!--
+  Structural replica of LinkedIn's server-driven feed (observed 2026-11-27).
+  Hashed class names omitted; only the attributes KEEP relies on are kept.
+  All names and text are invented.
+-->
+<main>
+  <div>
+    <!-- Post 1: full post with social context header, text, image, counts as button text -->
+    <div role="listitem" componentkey="update-card-focusIcpG4l_J4MeJ-JrbFKKFeedType_MAIN_FEED_RELEVANCE">
+      <div data-display-contents="true">
+        <div componentkey="IcpG4l_J4MeJ-JrbFKK">
+          <div>
+            <a href="https://www.linkedin.com/in/sam-context/?miniProfileUrn=urn%3Ali%3Afsd_profile%3AX">Sam Context</a>
+            <span>likes this</span>
+          </div>
+          <div>
+            <a href="https://www.linkedin.com/in/jane-doe-123/?miniProfileUrn=abc" aria-label="View Jane Doe’s profile"><img width="48" height="48" src="data:," alt="" /></a>
+            <a href="https://www.linkedin.com/in/jane-doe-123/"><span>Jane Doe</span></a>
+            <span>• 1st</span>
+            <p>Staff Engineer at Example Oy</p>
+            <span>17h •</span>
+            <div>
+              <button type="button" componentkey="k1" aria-label="Open control menu for post by Jane Doe">…</button>
+              <button type="button" aria-label="Hide post by Jane Doe">×</button>
+            </div>
+          </div>
+          <div data-testid="expandable-text-box">Shipping a vector database to production taught us three lessons.<br><br>1. Indexes are not free<br>2. Measure recall, not vibes<br><br><a href="https://www.linkedin.com/search/results/all/?keywords=%23ai">hashtag#AI</a> <a href="https://www.linkedin.com/search/results/all/?keywords=%23rag">hashtag#RAG</a><button data-testid="expandable-text-button">… more</button></div>
+          <div><img width="552" src="data:," alt="Architecture diagram" /></div>
+          <div>
+            <a tabindex="0" href="#" aria-label="Open reactions"><span>1,204 reactions</span></a>
+          </div>
+          <div class="action-row">
+            <a tabindex="0" href="#" aria-label="Switch actor"></a>
+            <div><button type="button" aria-label="Reaction button state: no reaction">1,204</button><button type="button" aria-label="Open reactions menu"></button></div>
+            <button type="button" aria-label="Comment">87</button>
+            <button type="button" aria-label="Repost">12</button>
+            <a aria-disabled="false" href="#" aria-label="Send in a private message">Send</a>
+            <div style="display:grid">reaction icons</div>
+            <a tabindex="0" href="#" aria-labelledby="x"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Post 2: promoted company post, video, no text, no comments/reposts (zero-width) -->
+    <div role="listitem" componentkey="update-card-focusFGFCVBXC9bY0i26ioRzFeedType_MAIN_FEED_RELEVANCE">
+      <div componentkey="FGFCVBXC9bY0i26ioRz">
+        <div>
+          <a href="https://www.linkedin.com/company/acme-tools/" aria-label="Acme Tools"><img width="48" src="data:," alt="" /></a>
+          <a href="https://www.linkedin.com/company/acme-tools/"><span>Acme Tools</span></a>
+          <span>Promoted</span>
+          <button type="button" aria-label="Open control menu for post by Acme Tools">…</button>
+        </div>
+        <video src=""></video>
+        <div class="action-row">
+          <div><button type="button" aria-label="Reaction button state: no reaction">133</button></div>
+          <button type="button" aria-label="Comment">&#8203;</button>
+          <button type="button" aria-label="Repost">&#8203;</button>
+          <a href="#" aria-label="Send in a private message">Send</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Post 3: header anchor exposes the activity URN (seen on some social-context posts) -->
+    <div role="listitem" componentkey="update-card-focusU7WYwigwlhU18zh_ZtvOFeedType_MAIN_FEED_RELEVANCE">
+      <div>
+        <span data-sdui-anchor-id="feed-header-urn:li:activity:7399123456789012345-0"></span>
+        <a href="https://www.linkedin.com/in/vikas-example/"><span>Vikas Example</span></a>
+        <button type="button" aria-label="Open control menu for post by Vikas Example">…</button>
+        <div data-testid="expandable-text-box">An unknown team just shipped an AI teammate that runs on your laptop. Thoughts?</div>
+        <div class="action-row">
+          <div><button type="button" aria-label="Reaction button state: no reaction">2.3K</button></div>
+          <button type="button" aria-label="Comment">18</button>
+          <button type="button" aria-label="Repost">11</button>
+          <a href="#" aria-label="Send in a private message">Send</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Not a post: suggestion module without post menu or text -->
+    <div role="listitem" componentkey="add-to-your-feed">
+      <a href="https://www.linkedin.com/company/slush/">Slush</a><button type="button">Follow</button>
+    </div>
+  </div>
+</main>
